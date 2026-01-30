@@ -1,0 +1,16 @@
+{
+  "name": "directus-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "node-fetch": "latest",
+    "zod": "latest"
+  }
+}
